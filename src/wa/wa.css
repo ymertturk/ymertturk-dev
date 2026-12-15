@@ -87,3 +87,36 @@
 
 .toast { position: fixed; left: 50%; bottom: 24px; transform: translate(-50%, 20px); opacity: 0; pointer-events: none; padding: 12px 18px; border-radius: 12px; background: #1a1d2e; border: 1px solid var(--line-2); color: var(--ink); font-size: 14px; transition: opacity .25s, transform .25s; z-index: 100; max-width: calc(100vw - 32px); overflow-wrap: anywhere; }
 .toast.is-on { opacity: 1; transform: translate(-50%, 0); }
+
+/* Sol sütun + Dünya Sıralaması kartı */
+.wa-col { display: grid; gap: 18px; min-width: 0; }
+.wa-rank { padding: 0; overflow: hidden; }
+.wa-rank__head { width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 20px clamp(20px, 3vw, 30px); background: none; border: 0; color: var(--ink); text-align: left; cursor: pointer; font: inherit; }
+.wa-rank__head > span:first-child { display: grid; gap: 4px; }
+.wa-rank__title { font-weight: 700; font-size: 17px; letter-spacing: -0.01em; }
+.wa-rank__toggle { flex: none; font: 600 13px/1 var(--sans); padding: 9px 14px; border-radius: 10px; border: 1px solid rgba(129,140,248,.4); color: var(--ink); background: rgba(129,140,248,.1); }
+.wa-rank__body { display: grid; gap: 18px; padding: 0 clamp(20px, 3vw, 30px) clamp(20px, 3vw, 30px); border-top: 1px solid var(--line); padding-top: 20px; }
+.wa-rank > .wa-status { margin: 0 clamp(20px, 3vw, 30px) 22px; }
+.wa input.is-bad { border-color: rgba(251,191,36,.6); }
+.wa input:disabled, .wa select:disabled { opacity: .5; cursor: not-allowed; }
+.wa-check--top { align-self: start; margin-top: 30px; flex-wrap: wrap; }
+.wa-checks { display: grid; gap: 10px; }
+.wa-catlist { display: grid; gap: 4px; margin-top: -8px; }
+.wa-catlist li { position: relative; padding-left: 16px; font-size: 13px; color: var(--ink-3); }
+.wa-catlist li::before { content: '·'; position: absolute; left: 4px; color: var(--a1); }
+.wa-break { border: 1px solid var(--line); border-radius: 14px; background: rgba(5,6,12,.5); padding: 6px 16px; }
+.wa-break div { display: flex; justify-content: space-between; gap: 12px; padding: 9px 0; border-bottom: 1px dashed var(--line); font-size: 14.5px; }
+.wa-break div:last-child { border-bottom: 0; }
+.wa-break dt { color: var(--ink-2); }
+.wa-break dd { font: 600 15px/1.2 var(--mono); }
+.wa-break dd.neg { color: #fca5a5; }
+.wa-break dd.pos { color: var(--ok); }
+.wa-break__sum dt, .wa-break__sum dd { color: var(--ink); }
+.wa-break__total { border-top: 1px solid var(--line-2); margin-top: 2px; }
+.wa-break__total dt { color: var(--ink); font-weight: 700; }
+.wa-break__total dd { font-size: 22px; background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.wa-rank__notes { display: grid; gap: 6px; }
+.wa-rank__notes li { position: relative; padding-left: 18px; font-size: 13px; color: var(--ink-3); }
+.wa-rank__notes li::before { content: '›'; position: absolute; left: 2px; color: var(--a1); font-family: var(--mono); }
+.wa-hint a { color: var(--ink-2); text-decoration: none; border-bottom: 1px dashed var(--line-2); }
+@media (max-width: 560px) { .wa-check--top { margin-top: 0; } }

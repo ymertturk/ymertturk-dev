@@ -1,0 +1,3164 @@
+{
+ "source": "https://worldathletics.org/world-ranking-rules/basics",
+ "inForce": "2026-01-01",
+ "placing": {
+  "tf_final": {
+   "table": "2.2",
+   "title": "Placing Scores for Track & Field Events in the Final of the competitions",
+   "cols": [
+    "OW",
+    "DF",
+    "GW",
+    "GL",
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "rows": [
+    {
+     "place": "1st",
+     "v": [
+      260,
+      170,
+      140,
+      120,
+      100,
+      70,
+      42,
+      28,
+      18,
+      11
+     ]
+    },
+    {
+     "place": "2nd",
+     "v": [
+      230,
+      150,
+      120,
+      105,
+      84,
+      56,
+      35,
+      24,
+      15,
+      7
+     ]
+    },
+    {
+     "place": "3rd",
+     "v": [
+      210,
+      130,
+      110,
+      95,
+      77,
+      49,
+      31,
+      21,
+      13,
+      4
+     ]
+    },
+    {
+     "place": "4th",
+     "v": [
+      190,
+      120,
+      100,
+      85,
+      70,
+      42,
+      28,
+      18,
+      11,
+      null
+     ]
+    },
+    {
+     "place": "5th",
+     "v": [
+      175,
+      110,
+      90,
+      75,
+      63,
+      38,
+      25,
+      15,
+      9,
+      null
+     ]
+    },
+    {
+     "place": "6th",
+     "v": [
+      160,
+      100,
+      80,
+      70,
+      56,
+      34,
+      22,
+      13,
+      7,
+      null
+     ]
+    },
+    {
+     "place": "7th",
+     "v": [
+      150,
+      95,
+      75,
+      65,
+      49,
+      30,
+      19,
+      12,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "8th",
+     "v": [
+      140,
+      90,
+      70,
+      60,
+      42,
+      27,
+      16,
+      11,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "9th",
+     "v": [
+      91,
+      63,
+      49,
+      42,
+      35,
+      24,
+      14,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "10th",
+     "v": [
+      84,
+      56,
+      42,
+      35,
+      31,
+      21,
+      12,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "11th",
+     "v": [
+      77,
+      49,
+      35,
+      31,
+      27,
+      18,
+      10,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "12th",
+     "v": [
+      70,
+      42,
+      32,
+      28,
+      24,
+      15,
+      8,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "13th",
+     "v": [
+      66,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "14th",
+     "v": [
+      63,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "15th",
+     "v": [
+      60,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "16th",
+     "v": [
+      57,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    }
+   ]
+  },
+  "tf_before9": {
+   "table": "2.3",
+   "title": "Placing Scores for Track and Field events in the round before the Final – if Final is of max. 9 athletes",
+   "cols": [
+    "OW",
+    "DF",
+    "GW",
+    "GL"
+   ],
+   "rows": [
+    {
+     "place": "Q or q to Final",
+     "v": [
+      100,
+      70,
+      60,
+      50
+     ]
+    },
+    {
+     "place": "9th",
+     "v": [
+      91,
+      63,
+      49,
+      42
+     ]
+    },
+    {
+     "place": "10th",
+     "v": [
+      84,
+      56,
+      42,
+      35
+     ]
+    },
+    {
+     "place": "11th",
+     "v": [
+      77,
+      49,
+      35,
+      31
+     ]
+    },
+    {
+     "place": "12th",
+     "v": [
+      70,
+      42,
+      32,
+      28
+     ]
+    },
+    {
+     "place": "13th",
+     "v": [
+      60,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "14th",
+     "v": [
+      56,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "15th",
+     "v": [
+      53,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "16th",
+     "v": [
+      50,
+      null,
+      null,
+      null
+     ]
+    }
+   ]
+  },
+  "tf_before10": {
+   "table": "2.4",
+   "title": "Placing Scores for Track and Field events in the round before the Final– if Final is of 10 or more athletes",
+   "cols": [
+    "OW",
+    "DF",
+    "GW",
+    "GL"
+   ],
+   "rows": [
+    {
+     "place": "Q or q to Final",
+     "v": [
+      70,
+      46,
+      35,
+      28
+     ]
+    },
+    {
+     "place": "11th",
+     "v": [
+      66,
+      39,
+      28,
+      25
+     ]
+    },
+    {
+     "place": "12th",
+     "v": [
+      62,
+      35,
+      25,
+      21
+     ]
+    },
+    {
+     "place": "13th",
+     "v": [
+      59,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "14th",
+     "v": [
+      56,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "15th",
+     "v": [
+      53,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "16th",
+     "v": [
+      50,
+      null,
+      null,
+      null
+     ]
+    }
+   ]
+  },
+  "d5000_final": {
+   "table": "2.5",
+   "title": "Placing Scores for 5000m and 3000mSC in the Final of the competitions",
+   "cols": [
+    "OW",
+    "DF",
+    "GW",
+    "GL",
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "rows": [
+    {
+     "place": "1st",
+     "v": [
+      215,
+      130,
+      115,
+      95,
+      70,
+      50,
+      35,
+      25,
+      14,
+      8
+     ]
+    },
+    {
+     "place": "",
+     "v": [
+      190,
+      115,
+      95,
+      85,
+      63,
+      42,
+      28,
+      19,
+      11,
+      5
+     ]
+    },
+    {
+     "place": "3rd",
+     "v": [
+      170,
+      100,
+      85,
+      77,
+      56,
+      35,
+      24,
+      15,
+      9,
+      3
+     ]
+    },
+    {
+     "place": "4th",
+     "v": [
+      155,
+      87,
+      77,
+      70,
+      49,
+      31,
+      21,
+      13,
+      8,
+      null
+     ]
+    },
+    {
+     "place": "5th",
+     "v": [
+      140,
+      80,
+      70,
+      63,
+      42,
+      27,
+      18,
+      11,
+      7,
+      null
+     ]
+    },
+    {
+     "place": "6th",
+     "v": [
+      130,
+      73,
+      63,
+      56,
+      35,
+      24,
+      16,
+      9,
+      6,
+      null
+     ]
+    },
+    {
+     "place": "7th",
+     "v": [
+      120,
+      66,
+      56,
+      49,
+      31,
+      21,
+      14,
+      8,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "8th",
+     "v": [
+      110,
+      59,
+      49,
+      42,
+      27,
+      18,
+      13,
+      7,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "9th",
+     "v": [
+      77,
+      49,
+      39,
+      32,
+      24,
+      15,
+      11,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "10th",
+     "v": [
+      70,
+      42,
+      32,
+      28,
+      21,
+      13,
+      9,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "11th",
+     "v": [
+      63,
+      38,
+      28,
+      24,
+      18,
+      11,
+      8,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "12th",
+     "v": [
+      56,
+      35,
+      25,
+      21,
+      15,
+      9,
+      7,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "13th",
+     "v": [
+      52,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "14th",
+     "v": [
+      49,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "15th",
+     "v": [
+      46,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "16th",
+     "v": [
+      43,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    }
+   ]
+  },
+  "d5000_beforeOW": {
+   "table": "2.6",
+   "title": "Placing Scores for 5000m and 3000mSC in the round before the Final in OW Category",
+   "cols": [
+    "OW"
+   ],
+   "rows": [
+    {
+     "place": "Q or q to Final",
+     "v": [
+      56
+     ]
+    },
+    {
+     "place": "10-13th",
+     "v": [
+      52
+     ]
+    },
+    {
+     "place": "14th",
+     "v": [
+      49
+     ]
+    },
+    {
+     "place": "15th",
+     "v": [
+      46
+     ]
+    },
+    {
+     "place": "16th",
+     "v": [
+      43
+     ]
+    }
+   ]
+  },
+  "d5000_before9": {
+   "table": "2.7",
+   "title": "Placing Scores for 5000m and 3000mSC in the round before the Final if Final is of max. 9 athletes",
+   "cols": [
+    "DF",
+    "GW",
+    "GL"
+   ],
+   "rows": [
+    {
+     "place": "Q or q to Final",
+     "v": [
+      60,
+      42,
+      35
+     ]
+    },
+    {
+     "place": "9th",
+     "v": [
+      49,
+      39,
+      31
+     ]
+    },
+    {
+     "place": "10th",
+     "v": [
+      42,
+      32,
+      27
+     ]
+    },
+    {
+     "place": "11th",
+     "v": [
+      38,
+      28,
+      24
+     ]
+    },
+    {
+     "place": "12th",
+     "v": [
+      35,
+      25,
+      21
+     ]
+    }
+   ]
+  },
+  "d5000_before10": {
+   "table": "2.8",
+   "title": "Placing Scores for 5000m and 3000mSC in the round before the Final if Final is of 10 or more athletes",
+   "cols": [
+    "DF",
+    "GW",
+    "GL"
+   ],
+   "rows": [
+    {
+     "place": "Q or q to Final",
+     "v": [
+      35,
+      25,
+      21
+     ]
+    },
+    {
+     "place": "11th",
+     "v": [
+      31,
+      21,
+      17
+     ]
+    },
+    {
+     "place": "12th",
+     "v": [
+      28,
+      18,
+      14
+     ]
+    }
+   ]
+  },
+  "d10000_final": {
+   "table": "2.9",
+   "title": "Placing Scores for 10,000m",
+   "cols": [
+    "OW",
+    "DF",
+    "GW",
+    "GL",
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "rows": [
+    {
+     "place": "1st",
+     "v": [
+      200,
+      125,
+      100,
+      80,
+      56,
+      42,
+      32,
+      21,
+      14,
+      7
+     ]
+    },
+    {
+     "place": "2nd",
+     "v": [
+      175,
+      105,
+      85,
+      65,
+      49,
+      35,
+      27,
+      15,
+      10,
+      4
+     ]
+    },
+    {
+     "place": "3rd",
+     "v": [
+      160,
+      95,
+      75,
+      55,
+      42,
+      31,
+      22,
+      13,
+      7,
+      2
+     ]
+    },
+    {
+     "place": "4th",
+     "v": [
+      145,
+      85,
+      65,
+      46,
+      35,
+      27,
+      18,
+      11,
+      6,
+      null
+     ]
+    },
+    {
+     "place": "5th",
+     "v": [
+      130,
+      75,
+      56,
+      39,
+      31,
+      24,
+      15,
+      10,
+      5,
+      null
+     ]
+    },
+    {
+     "place": "6th",
+     "v": [
+      120,
+      67,
+      49,
+      35,
+      27,
+      21,
+      13,
+      9,
+      4,
+      null
+     ]
+    },
+    {
+     "place": "7th",
+     "v": [
+      110,
+      60,
+      42,
+      31,
+      24,
+      18,
+      12,
+      8,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "8th",
+     "v": [
+      100,
+      53,
+      35,
+      28,
+      21,
+      15,
+      11,
+      7,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "9th",
+     "v": [
+      67,
+      35,
+      28,
+      21,
+      18,
+      13,
+      10,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "10th",
+     "v": [
+      60,
+      28,
+      22,
+      18,
+      15,
+      11,
+      9,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "11th",
+     "v": [
+      53,
+      24,
+      19,
+      15,
+      13,
+      9,
+      8,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "12th",
+     "v": [
+      46,
+      21,
+      17,
+      14,
+      11,
+      8,
+      7,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "13th",
+     "v": [
+      42,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "14th",
+     "v": [
+      38,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "15th",
+     "v": [
+      35,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "16th",
+     "v": [
+      32,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    }
+   ]
+  },
+  "road10k_tf_final": {
+   "table": "2.10",
+   "title": "Placing Scores for 10km Road Race",
+   "cols": [
+    "OW",
+    "DF",
+    "GW",
+    "GL",
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "rows": [
+    {
+     "place": "1st",
+     "v": [
+      70,
+      50,
+      42,
+      32,
+      21,
+      14,
+      7,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "2nd",
+     "v": [
+      60,
+      42,
+      35,
+      27,
+      15,
+      10,
+      4,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "3rd",
+     "v": [
+      53,
+      35,
+      31,
+      22,
+      13,
+      7,
+      2,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "4th",
+     "v": [
+      46,
+      31,
+      27,
+      18,
+      11,
+      6,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "5th",
+     "v": [
+      39,
+      27,
+      24,
+      15,
+      10,
+      5,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "6th",
+     "v": [
+      35,
+      24,
+      21,
+      13,
+      9,
+      4,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "7th",
+     "v": [
+      31,
+      21,
+      18,
+      12,
+      8,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "8th",
+     "v": [
+      27,
+      18,
+      15,
+      11,
+      7,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "9th",
+     "v": [
+      24,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "10th",
+     "v": [
+      21,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "11th",
+     "v": [
+      18,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "12th",
+     "v": [
+      15,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    }
+   ]
+  },
+  "ce_final": {
+   "table": "3.1",
+   "title": "Placing Scores for Combined Events",
+   "cols": [
+    "OW",
+    "DF",
+    "GW",
+    "GL",
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "rows": [
+    {
+     "place": "1st",
+     "v": [
+      200,
+      125,
+      100,
+      80,
+      56,
+      42,
+      32,
+      21,
+      14,
+      7
+     ]
+    },
+    {
+     "place": "2nd",
+     "v": [
+      175,
+      105,
+      85,
+      65,
+      49,
+      35,
+      27,
+      15,
+      10,
+      4
+     ]
+    },
+    {
+     "place": "3rd",
+     "v": [
+      160,
+      95,
+      75,
+      55,
+      42,
+      31,
+      22,
+      13,
+      7,
+      2
+     ]
+    },
+    {
+     "place": "4th",
+     "v": [
+      145,
+      85,
+      65,
+      46,
+      35,
+      27,
+      18,
+      11,
+      6,
+      null
+     ]
+    },
+    {
+     "place": "5th",
+     "v": [
+      130,
+      75,
+      56,
+      39,
+      31,
+      24,
+      15,
+      10,
+      5,
+      null
+     ]
+    },
+    {
+     "place": "6th",
+     "v": [
+      120,
+      67,
+      49,
+      35,
+      27,
+      21,
+      13,
+      9,
+      4,
+      null
+     ]
+    },
+    {
+     "place": "7th",
+     "v": [
+      110,
+      60,
+      42,
+      31,
+      24,
+      18,
+      12,
+      8,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "8th",
+     "v": [
+      100,
+      53,
+      35,
+      28,
+      21,
+      15,
+      11,
+      7,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "9th",
+     "v": [
+      67,
+      35,
+      25,
+      21,
+      15,
+      13,
+      10,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "10th",
+     "v": [
+      60,
+      28,
+      21,
+      17,
+      13,
+      11,
+      9,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "11th",
+     "v": [
+      53,
+      24,
+      17,
+      14,
+      11,
+      9,
+      8,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "12th",
+     "v": [
+      46,
+      21,
+      13,
+      11,
+      9,
+      8,
+      7,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "13th",
+     "v": [
+      42,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "14th",
+     "v": [
+      38,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "15th",
+     "v": [
+      35,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "16th",
+     "v": [
+      32,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    }
+   ]
+  },
+  "mar_final": {
+   "table": "4.1",
+   "title": "Placing Scores for Marathon",
+   "cols": [
+    "OW",
+    "GW",
+    "GL",
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "rows": [
+    {
+     "place": "1st",
+     "v": [
+      200,
+      120,
+      100,
+      50,
+      32,
+      21,
+      14,
+      7,
+      4
+     ]
+    },
+    {
+     "place": "2nd",
+     "v": [
+      160,
+      90,
+      75,
+      42,
+      25,
+      17,
+      11,
+      5,
+      2
+     ]
+    },
+    {
+     "place": "3rd",
+     "v": [
+      145,
+      80,
+      65,
+      35,
+      21,
+      14,
+      8,
+      4,
+      1
+     ]
+    },
+    {
+     "place": "4th",
+     "v": [
+      130,
+      70,
+      53,
+      28,
+      17,
+      11,
+      7,
+      3,
+      null
+     ]
+    },
+    {
+     "place": "5th",
+     "v": [
+      115,
+      60,
+      42,
+      21,
+      14,
+      9,
+      6,
+      2,
+      null
+     ]
+    },
+    {
+     "place": "6th",
+     "v": [
+      105,
+      53,
+      35,
+      17,
+      11,
+      7,
+      5,
+      1,
+      null
+     ]
+    },
+    {
+     "place": "7th",
+     "v": [
+      100,
+      46,
+      28,
+      14,
+      9,
+      5,
+      4,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "8th",
+     "v": [
+      95,
+      39,
+      21,
+      11,
+      7,
+      4,
+      3,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "9th",
+     "v": [
+      56,
+      32,
+      18,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "10th",
+     "v": [
+      49,
+      25,
+      15,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "11th",
+     "v": [
+      42,
+      18,
+      13,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "12th",
+     "v": [
+      35,
+      14,
+      12,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "13th",
+     "v": [
+      31,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "14th",
+     "v": [
+      28,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "15th",
+     "v": [
+      26,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "16th",
+     "v": [
+      24,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "17th",
+     "v": [
+      22,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "18th",
+     "v": [
+      20,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "19th",
+     "v": [
+      19,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "20th",
+     "v": [
+      18,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    }
+   ]
+  },
+  "mar_similar": {
+   "table": "4.2",
+   "title": "Placing Scores for Half Marathon (when similar event), 25km and 30km",
+   "cols": [
+    "GW",
+    "GL",
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "rows": [
+    {
+     "place": "1st",
+     "v": [
+      32,
+      21,
+      14,
+      7,
+      4,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "2nd",
+     "v": [
+      25,
+      15,
+      11,
+      5,
+      2,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "3rd",
+     "v": [
+      21,
+      13,
+      8,
+      4,
+      1,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "4th",
+     "v": [
+      17,
+      11,
+      7,
+      3,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "5th",
+     "v": [
+      14,
+      9,
+      6,
+      2,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "6th",
+     "v": [
+      11,
+      8,
+      5,
+      1,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "7th",
+     "v": [
+      9,
+      7,
+      4,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "8th",
+     "v": [
+      7,
+      6,
+      3,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "9th",
+     "v": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "10th",
+     "v": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "11th",
+     "v": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "12th",
+     "v": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    }
+   ]
+  },
+  "road_final": {
+   "table": "4.3",
+   "title": "Placing Scores for the Road Running Event Group",
+   "cols": [
+    "OW",
+    "GW",
+    "GL",
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "rows": [
+    {
+     "place": "1st",
+     "v": [
+      190,
+      100,
+      65,
+      50,
+      32,
+      21,
+      14,
+      7,
+      4
+     ]
+    },
+    {
+     "place": "2nd",
+     "v": [
+      155,
+      75,
+      49,
+      42,
+      25,
+      17,
+      11,
+      5,
+      2
+     ]
+    },
+    {
+     "place": "3rd",
+     "v": [
+      140,
+      65,
+      42,
+      35,
+      21,
+      14,
+      8,
+      4,
+      1
+     ]
+    },
+    {
+     "place": "4th",
+     "v": [
+      125,
+      53,
+      35,
+      28,
+      17,
+      11,
+      7,
+      3,
+      null
+     ]
+    },
+    {
+     "place": "5th",
+     "v": [
+      110,
+      42,
+      31,
+      21,
+      14,
+      9,
+      6,
+      2,
+      null
+     ]
+    },
+    {
+     "place": "6th",
+     "v": [
+      100,
+      35,
+      27,
+      17,
+      11,
+      7,
+      5,
+      1,
+      null
+     ]
+    },
+    {
+     "place": "7th",
+     "v": [
+      95,
+      31,
+      24,
+      14,
+      9,
+      5,
+      4,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "8th",
+     "v": [
+      90,
+      27,
+      21,
+      11,
+      7,
+      4,
+      3,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "9th",
+     "v": [
+      56,
+      24,
+      14,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "10th",
+     "v": [
+      49,
+      21,
+      11,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "11th",
+     "v": [
+      42,
+      18,
+      8,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "12th",
+     "v": [
+      35,
+      15,
+      7,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    }
+   ]
+  },
+  "rwhm_final": {
+   "table": "5.1",
+   "title": "Placing Scores for Men’s and Women’s Half Marathon Race Walking Event Groups",
+   "cols": [
+    "OW",
+    "GW",
+    "GL",
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "rows": [
+    {
+     "place": "1st",
+     "v": [
+      195,
+      100,
+      80,
+      56,
+      42,
+      32,
+      21,
+      14,
+      7
+     ]
+    },
+    {
+     "place": "2nd",
+     "v": [
+      175,
+      85,
+      65,
+      49,
+      35,
+      27,
+      15,
+      10,
+      4
+     ]
+    },
+    {
+     "place": "3rd",
+     "v": [
+      160,
+      75,
+      55,
+      42,
+      31,
+      22,
+      13,
+      7,
+      2
+     ]
+    },
+    {
+     "place": "4th",
+     "v": [
+      145,
+      65,
+      46,
+      35,
+      27,
+      18,
+      11,
+      6,
+      null
+     ]
+    },
+    {
+     "place": "5th",
+     "v": [
+      130,
+      56,
+      39,
+      31,
+      24,
+      15,
+      10,
+      5,
+      null
+     ]
+    },
+    {
+     "place": "6th",
+     "v": [
+      120,
+      49,
+      35,
+      27,
+      21,
+      13,
+      9,
+      4,
+      null
+     ]
+    },
+    {
+     "place": "7th",
+     "v": [
+      110,
+      42,
+      31,
+      24,
+      18,
+      12,
+      8,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "8th",
+     "v": [
+      105,
+      35,
+      28,
+      21,
+      15,
+      11,
+      7,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "9th",
+     "v": [
+      67,
+      25,
+      21,
+      15,
+      13,
+      10,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "10th",
+     "v": [
+      60,
+      21,
+      17,
+      13,
+      11,
+      9,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "11th",
+     "v": [
+      53,
+      17,
+      14,
+      11,
+      9,
+      8,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "12th",
+     "v": [
+      46,
+      13,
+      11,
+      9,
+      8,
+      7,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "13th",
+     "v": [
+      42,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "14th",
+     "v": [
+      38,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "15th",
+     "v": [
+      34,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "16th",
+     "v": [
+      31,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "17th",
+     "v": [
+      29,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "18th",
+     "v": [
+      26,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "19th",
+     "v": [
+      24,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "20th",
+     "v": [
+      22,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    }
+   ]
+  },
+  "rwmar_main": {
+   "table": "5.2",
+   "title": "Placing Scores for the Main Events: Men’s and Women’s Marathon Race Walking",
+   "cols": [
+    "OW",
+    "GW",
+    "GL",
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "rows": [
+    {
+     "place": "1st",
+     "v": [
+      200,
+      120,
+      100,
+      50,
+      32,
+      21,
+      14,
+      7,
+      4
+     ]
+    },
+    {
+     "place": "2nd",
+     "v": [
+      160,
+      90,
+      75,
+      42,
+      25,
+      17,
+      11,
+      5,
+      2
+     ]
+    },
+    {
+     "place": "3rd",
+     "v": [
+      145,
+      80,
+      65,
+      35,
+      21,
+      14,
+      8,
+      4,
+      1
+     ]
+    },
+    {
+     "place": "4th",
+     "v": [
+      130,
+      70,
+      53,
+      28,
+      17,
+      11,
+      7,
+      3,
+      null
+     ]
+    },
+    {
+     "place": "5th",
+     "v": [
+      115,
+      60,
+      42,
+      21,
+      14,
+      9,
+      6,
+      2,
+      null
+     ]
+    },
+    {
+     "place": "6th",
+     "v": [
+      105,
+      53,
+      35,
+      17,
+      11,
+      7,
+      5,
+      1,
+      null
+     ]
+    },
+    {
+     "place": "7th",
+     "v": [
+      98,
+      46,
+      28,
+      14,
+      9,
+      6,
+      4,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "8th",
+     "v": [
+      91,
+      39,
+      21,
+      11,
+      7,
+      5,
+      3,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "9th",
+     "v": [
+      56,
+      32,
+      18,
+      9,
+      6,
+      4,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "10th",
+     "v": [
+      49,
+      25,
+      15,
+      8,
+      5,
+      3,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "11th",
+     "v": [
+      42,
+      18,
+      13,
+      7,
+      4,
+      2,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "12th",
+     "v": [
+      35,
+      14,
+      12,
+      6,
+      3,
+      1,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "13th",
+     "v": [
+      31,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "14th",
+     "v": [
+      28,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "15th",
+     "v": [
+      26,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "16th",
+     "v": [
+      24,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "17th",
+     "v": [
+      22,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "18th",
+     "v": [
+      20,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "19th",
+     "v": [
+      19,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "20th",
+     "v": [
+      18,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    }
+   ]
+  },
+  "rwmar_similar": {
+   "table": "5.3",
+   "title": "Placing Scores for Similar Events: 30km/30,000m, 35km/35,000m Race Walking and 50km/50,000m Race Walking",
+   "cols": [
+    "OW",
+    "GW",
+    "GL",
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "rows": [
+    {
+     "place": "1st",
+     "v": [
+      56,
+      32,
+      21,
+      14,
+      7,
+      4,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "2nd",
+     "v": [
+      49,
+      25,
+      15,
+      11,
+      5,
+      2,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "3rd",
+     "v": [
+      42,
+      21,
+      13,
+      8,
+      4,
+      1,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "4th",
+     "v": [
+      35,
+      17,
+      11,
+      7,
+      3,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "5th",
+     "v": [
+      28,
+      14,
+      9,
+      6,
+      2,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "6th",
+     "v": [
+      21,
+      11,
+      8,
+      5,
+      1,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "7th",
+     "v": [
+      18,
+      9,
+      7,
+      4,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "8th",
+     "v": [
+      15,
+      7,
+      6,
+      3,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "9th",
+     "v": [
+      13,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "10th",
+     "v": [
+      11,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "11th",
+     "v": [
+      9,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "place": "12th",
+     "v": [
+      7,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    }
+   ]
+  }
+ },
+ "categories": {
+  "tf": {
+   "OW": [
+    "Olympic Games",
+    "World Athletics Championships"
+   ],
+   "DF": [
+    "Diamond League Finals"
+   ],
+   "GW": [
+    "World Athletics Indoor Championships",
+    "World Athletics Cross Country Championships (senior race)",
+    "Diamond League Meetings (DL disciplines only)",
+    "World Athletics Continental Tour Gold (Hammer Throw only)"
+   ],
+   "GL": [
+    "Area Senior Outdoor Championships"
+   ],
+   "A": [
+    "Major Games (All-African, Asian, Commonwealth, Pan American, European, South American)",
+    "Diamond League Meetings (Additional international events with at least 50% of DL prize money)",
+    "World Athletics Continental Tour Gold Meetings",
+    "World Athletics Indoor Tour Gold Level Meetings",
+    "Other one day meetings, exceptionally agreed by World Athletics and offering at minimum the same prize money structure as the Continental Tour Gold",
+    "Area Senior Indoor Championships"
+   ],
+   "B": [
+    "Regional Games & Athletics Championships (Universiade, Francophone Games Ibero-American Championships, CAC Games, Balkan Championships)",
+    "World Athletics Continental Tour Silver Meetings",
+    "World Athletics Indoor Tour Silver Meetings",
+    "Area second tier Championships (European Team Championships 1st Division, European 10,000m Cup)",
+    "National Senior Championships (In Outdoor Main Events)",
+    "NCAA Div. I Outdoor Championships"
+   ],
+   "C": [
+    "World Athletics Series - U20 events (World U20 Championships)",
+    "World Athletics Continental Tour Bronze Meetings",
+    "World Athletics Indoor Tour Bronze Meetings",
+    "Asian Grand Prix Series",
+    "Area third tier Championships (Area U23 Championships, European Team Championships 2nd Division, Area Throwing Cup) and in Similar Events",
+    "Regional Games & Championships (Arab Championships, Mediterranean Games, CISM World Games)",
+    "NCAA Div. I Indoor Championships"
+   ],
+   "D": [
+    "Regional Championships, Games and Cups - third tier (First and senior division only)",
+    "World Athletics Continental Tour Challenger Series",
+    "World Athletics Indoor Tour Challenger Series",
+    "Area fourth tier Championships (Area U20 Championships, Area Club Championships [first division only], European Team Championships 3rd Division)",
+    "Traditional International Meetings: - subject to application and Area approval (e.g.: Finnkampen, Baltic Countries Championships, Games/Championships of the Small States of Europe)",
+    "Off Season Championships - National Senior Indoor / Short Track / Winter Throwing Championships in all events",
+    "Mediterranean U23 Championships",
+    "Youth Olympic Games"
+   ],
+   "E": [
+    "International Matches (Senior - Subject to WA / Area Permit)",
+    "Designated (national permit) meetings and competitions (Subject to MF/WA approval)",
+    "Area U18 Championships",
+    "European Youth Olympic Festival",
+    "Mediterranean U23 Indoor Championships"
+   ],
+   "F": [
+    "National permit meetings",
+    "Other competitions"
+   ]
+  },
+  "ce": {
+   "OW": [
+    "Olympic Games",
+    "World Athletics Championships"
+   ],
+   "GW": [
+    "World Athletics Indoor Championships"
+   ],
+   "GL": [
+    "Area Senior Outdoor Championships",
+    "Upgraded World Athletics Combined Events Tour Gold Meetings*: Götzis, Talence"
+   ],
+   "A": [
+    "Major Games (All-African, Asian, Commonwealth, Pan American, European, South American)",
+    "Area Senior Indoor Championships",
+    "World Athletics Combined Events Tour Gold Meetings"
+   ],
+   "B": [
+    "Regional Games & Athletics Championships (Universiade, Francophone Games Ibero-American Championships, CAC Games, Balkan Championships)",
+    "Area second tier Championships",
+    "World Athletics Combined Events Tour Silver Meetings",
+    "National Senior Championships (Outdoor)",
+    "NCAA Div. I Outdoor Championships"
+   ],
+   "C": [
+    "World Athletics Series - U20 events (World U20 Championships)",
+    "Area third tier Championships (Area U23 Championships)",
+    "Area Permit Outdoor Meetings",
+    "World Athletics Combined Events Tour Bronze Meetings",
+    "Regional Games & Championships - second tier (Arab Championships, Mediterranean Games, CISM World Games)",
+    "NCAA Div. I Indoor Championships"
+   ],
+   "D": [
+    "Regional Championships, Games and Cups - third tier (First and senior division only)",
+    "Area Permit Indoor Meetings",
+    "Area fourth tier Championships (Area U20 Championships)",
+    "Traditional International Meetings: - subject to application and Area approval (e.g.: Finnkampen, Baltic Countries Championships)",
+    "Off Season Championships - National Senior Indoor / Short Track Championships"
+   ],
+   "E": [
+    "International Matches (Senior - Subject to WA / Area Permit)",
+    "Designated (national permit) meetings and competitions (Subject to MF/WA approval)"
+   ],
+   "F": [
+    "National permit meetings",
+    "Other competitions"
+   ]
+  },
+  "road": {
+   "OW": [
+    "Olympic Games",
+    "World Athletics Championships"
+   ],
+   "GW": [
+    "World Athletics Half Marathon / Road Running Championships",
+    "World Athletics Platinum Label Marathons"
+   ],
+   "GL": [
+    "Area Senior Outdoor Championships",
+    "World Athletics Platinum Label Road Races (not including Marathons)"
+   ],
+   "A": [
+    "Major Games (All-African, Asian, Commonwealth, Pan American, European)",
+    "World Athletics Gold Label Marathons",
+    "Area Senior Marathon & Half Marathon Championships (when not part of the Area Championships)"
+   ],
+   "B": [
+    "Regional Games & Athletics Championships - first tier (Universiade, Francophone Games Ibero-American Championships, CAC Games, Balkan Championships)",
+    "Area second tier Senior Championships in Marathon",
+    "World Athletics Elite Label Marathons",
+    "World Athletics Gold Label Road Races (not including Marathons)",
+    "National Senior Championships (in Main Events)"
+   ],
+   "C": [
+    "World Athletics Elite Label Road Races (not including Marathons)",
+    "Area third tier Championships (Area U23 Championships) and in Similar Events",
+    "Regional Games & Championships (Arab Championships, Mediterranean Games, CISM World Games)"
+   ],
+   "D": [
+    "Regional Championships, Games and Cups (First and senior division only)",
+    "National Senior Championships (in Similar Events)"
+   ],
+   "E": [
+    "World Athletics Label Races"
+   ],
+   "F": [
+    "National Permit Races (If measured and certified)"
+   ]
+  },
+  "rw": {
+   "OW": [
+    "Olympic Games",
+    "World Athletics Championships"
+   ],
+   "GW": [
+    "World Athletics Race Walking Team Championships"
+   ],
+   "GL": [
+    "Area Senior Outdoor Championships (in Main Events)",
+    "Upgraded World Athletics Race Walking Tour Gold Meeting: La Coruña"
+   ],
+   "A": [
+    "Major Games (All-African, Asian, Commonwealth, Pan American, European, South American)",
+    "Area Senior Race Walking Championships (when not part of the Area Championships and in Main Events)",
+    "World Athletics Race Walking Tour Gold (senior Main Events only)"
+   ],
+   "B": [
+    "Regional Games & Athletics Championships - first tier (Universiade, Francophone Games, Ibero-American Championships, CAC Games, Balkan Championships)",
+    "World Athletics Race Walking Tour Silver (senior Main Events only)",
+    "National Senior Championships (20km/35km Race Walking)"
+   ],
+   "C": [
+    "World Athletics Series - U20 events (World U20, World Race Walking Team Championships)",
+    "Area Senior Outdoor Championships (in Similar Events)",
+    "World Athletics Race Walking Tour Bronze (senior Main Events only)",
+    "Area third tier Championships (Area U23 Championships)",
+    "Regional Games & Championships - second tier (Arab Championships, Mediterranean Games, CISM World Games)"
+   ],
+   "D": [
+    "Regional Championships, Games and Cups - third tier (First and senior division only)",
+    "Area fourth tier Championships (Area U20 Championships)",
+    "Traditional International Meetings: - subject to application and Area approval (e.g.: Finnkampen, Baltic Countries Championships)",
+    "National Senior Championships (Similar Events)",
+    "Mediterranean U23 Championships",
+    "Youth Olympic Games"
+   ],
+   "E": [
+    "International Matches (Senior - Subject to WA / Area Permit)",
+    "Designated (national permit) meetings and competitions (Subject to MF/WA approval)",
+    "Area U18 Championships"
+   ],
+   "F": [
+    "National permit meetings",
+    "Other competitions"
+   ]
+  }
+ }
+}

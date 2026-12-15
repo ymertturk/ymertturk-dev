@@ -5,7 +5,7 @@
 
 ## Araçlar / Tools
 
-- [WA Puan Hesaplayıcı / WA Points Calculator](https://ymertturk.dev/wa-calculator): World Athletics Scoring Tables of Athletics 2025 Revised Edition tablolarından derece ⇄ puan hesabı. 162 branş: açık hava, salon (kısa pist), yol, yürüyüş, bayrak; dekatlon, heptatlon, pentatlon; puanın diğer branşlardaki karşılığı. Ücretsiz, kayıt gerekmez, Türkçe ve İngilizce. Exact performance ⇄ points lookup in the official 2025 tables. Shareable URLs: `?category=outdoor|indoor&gender=men|women&event=100m&mark=10.27` or `&points=1200`.
+- [WA Puan Hesaplayıcı / WA Points Calculator](https://ymertturk.dev/wa-calculator): World Athletics Scoring Tables of Athletics 2025 Revised Edition tablolarından derece ⇄ puan hesabı. 162 branş: açık hava, salon (kısa pist), yol, yürüyüş, bayrak; dekatlon, heptatlon, pentatlon; puanın diğer branşlardaki karşılığı; Dünya Sıralaması performans puanı (2026 kuralları: rüzgâr, parkur düşüşü, yarışma kategorisi ve sıraya göre derece puanı). Ücretsiz, kayıt gerekmez, Türkçe ve İngilizce. Exact performance ⇄ points lookup in the official 2025 tables. Shareable URLs: `?category=outdoor|indoor&gender=men|women&event=100m&mark=10.27` or `&points=1200`.
 
 ## Çalışmalar / Work
 

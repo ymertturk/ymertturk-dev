@@ -3,6 +3,8 @@ import { DISCIPLINES, cePoints, type CParam } from './ceScoring';
 import { loadTable, pointsFor, type Table } from './engine';
 import type { EventDef } from './catalog';
 import type { WLang, WText } from './text';
+import { RankingCard } from './RankingCard';
+import { mergeUrl } from './url';
 
 function parseCe(raw: string, p: CParam): number | null {
   const s = raw.trim().replace(/,/g, '.');
@@ -20,6 +22,7 @@ export function Combined({ lang, t }: { lang: WLang; t: WText }) {
   const [dId, setDId] = useState(DISCIPLINES.some(d => d.id === q.get('d')) ? q.get('d')! : 'dec');
   const d = DISCIPLINES.find(x => x.id === dId)!;
   const flat = useMemo(() => d.events.flat(), [d]);
+  const ceEv = useMemo<EventDef | null>(() => (d.waTable ? { id: d.id, file: d.waTable.file, group: 'combined', kind: 's', tr: d.tr, en: d.en } : null), [d]);
   const [vals, setVals] = useState<string[]>(() => {
     const c = (q.get('c') || '').split('|');
     return flat.map((_, i) => c[i] ?? '');
@@ -52,15 +55,14 @@ export function Combined({ lang, t }: { lang: WLang; t: WText }) {
   const wa = waTable && total > 0 ? pointsFor(waTable, total * 100) : null;
 
   useEffect(() => {
-    const p = new URLSearchParams();
-    p.set('tab', 'combined'); p.set('d', dId);
-    if (vals.some(v => v.trim())) p.set('c', vals.map(v => v.trim()).join('|'));
-    history.replaceState(null, '', `${location.pathname}?${p.toString()}`);
+    mergeUrl({ tab: 'combined', d: dId, c: vals.some(v => v.trim()) ? vals.map(v => v.trim()).join('|') : null },
+      ['category', 'gender', 'event', 'mark', 'points', 'handTimed', 'wind', 'nwi', 'drop', 'rg']);
   }, [dId, vals]);
 
   let idx = 0;
   return (
     <div className="wa-grid">
+      <div className="wa-col">
       <section className="card wa-panel">
         <label className="wa-field">
           <span className="wa-label">{t.discipline}</span>
@@ -98,6 +100,12 @@ export function Combined({ lang, t }: { lang: WLang; t: WText }) {
           </div>
         ))}
       </section>
+      {d.waTable && ceEv && (
+        <RankingCard lang={lang} category={d.indoor ? 'indoor' : 'outdoor'}
+          ev={ceEv}
+          tablePoints={wa && wa.status !== 'below' ? wa.points : null} />
+      )}
+      </div>
       <aside className="card wa-result" aria-live="polite">
         <span className="label"><span className="label__hash">#</span>{d[lang]} · {filled}/{flat.length}</span>
         <div className="wa-big">{total || '—'}</div>

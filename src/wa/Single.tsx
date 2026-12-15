@@ -2,6 +2,8 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { EQUIV, GROUP_LABEL, eventsFor, findEvent, type Category, type EventDef, type Gender, type Group } from './catalog';
 import { formatMark, isWholeSeconds, loadTable, markFor, parseMark, placeholderFor, pointsFor, type Table } from './engine';
 import type { WLang, WText } from './text';
+import { RankingCard } from './RankingCard';
+import { mergeUrl } from './url';
 
 interface Props { lang: WLang; t: WText; onToast: (s: string) => void }
 
@@ -93,12 +95,12 @@ export function Single({ lang, t, onToast }: Props) {
 
   // URL'yi eski hesaplayıcıyla uyumlu tut
   useEffect(() => {
-    const q = new URLSearchParams();
-    q.set('category', category); q.set('gender', gender); q.set('event', ev.id);
-    if (driver === 'mark' && markText.trim()) q.set('mark', markText.trim());
-    if (driver === 'points' && pointsText.trim()) q.set('points', pointsText.trim());
-    if (handOn) q.set('handTimed', 'true');
-    history.replaceState(null, '', `${location.pathname}?${q.toString()}`);
+    mergeUrl({
+      category, gender, event: ev.id,
+      mark: driver === 'mark' && markText.trim() ? markText.trim() : null,
+      points: driver === 'points' && pointsText.trim() ? pointsText.trim() : null,
+      handTimed: handOn ? 'true' : null,
+    }, ['tab', 'd', 'c']);
   }, [category, gender, ev.id, driver, markText, pointsText, handOn]);
 
   const groups = useMemo(() => {
@@ -131,6 +133,7 @@ export function Single({ lang, t, onToast }: Props) {
 
   return (
     <div className="wa-grid">
+      <div className="wa-col">
       <section className="card wa-panel" aria-label={t.tabSingle}>
         <div className="wa-row2">
           <Segmented label={t.env} value={category} onChange={v => setCategory(v as Category)}
@@ -193,6 +196,8 @@ export function Single({ lang, t, onToast }: Props) {
           <button type="button" className="btn btn--ghost btn--sm" onClick={copy}>{t.copy}</button>
         </div>
       </section>
+      <RankingCard lang={lang} category={category} ev={ev} tablePoints={resultPoints} />
+      </div>
 
       <aside className="card wa-result" aria-live="polite">
         <span className="label"><span className="label__hash">#</span>{ev[lang]} · {gender === 'men' ? t.men : t.women} · {category === 'indoor' ? t.indoor : t.outdoor}</span>
