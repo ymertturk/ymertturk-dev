@@ -1,20 +1,68 @@
 {
   "rewrites": [
-    { "source": "/brain", "destination": "/brain/index.html" },
-    { "source": "/brain/:path*", "destination": "/brain/index.html" },
-    { "source": "/fba-tracker", "destination": "/fba-tracker/index.html" },
-    { "source": "/fba-tracker/:path*", "destination": "/fba-tracker/index.html" },
-    { "source": "/tedarik", "destination": "/tedarik/index.html" },
-    { "source": "/tedarik/:path*", "destination": "/tedarik/index.html" },
-    { "source": "/wa-calculator", "destination": "/wa-calculator/index.html" },
-    { "source": "/wa-calculator/:path*", "destination": "/wa-calculator/index.html" },
-    { "source": "/:path*", "destination": "/index.html" }
+    {
+      "source": "/brain",
+      "destination": "/brain/index.html"
+    },
+    {
+      "source": "/brain/:path*",
+      "destination": "/brain/index.html"
+    },
+    {
+      "source": "/fba-tracker",
+      "destination": "/fba-tracker/index.html"
+    },
+    {
+      "source": "/fba-tracker/:path*",
+      "destination": "/fba-tracker/index.html"
+    },
+    {
+      "source": "/tedarik",
+      "destination": "/tedarik/index.html"
+    },
+    {
+      "source": "/tedarik/:path*",
+      "destination": "/tedarik/index.html"
+    },
+    {
+      "source": "/wa-calculator",
+      "destination": "/wa-calculator/index.html"
+    },
+    {
+      "source": "/wa-calculator/:path*",
+      "destination": "/wa-calculator/index.html"
+    },
+    {
+      "source": "/:path*",
+      "destination": "/index.html"
+    }
   ],
   "headers": [
     {
-      "source": "/(.*)",
+      "source": "/((?!assets/|wa-calculator/assets/).*)",
       "headers": [
-        { "key": "Cache-Control", "value": "no-cache, no-store, must-revalidate" }
+        {
+          "key": "Cache-Control",
+          "value": "no-cache, no-store, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/assets/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/wa-calculator/assets/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
       ]
     }
   ]

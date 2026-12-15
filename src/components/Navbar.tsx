@@ -1,72 +1,53 @@
-import { useState, useEffect } from 'react';
+import { useEffect, useState } from 'react';
 import { useI18n } from '../i18n';
 
 export function Navbar() {
     const { lang, setLang, t } = useI18n();
+    const [open, setOpen] = useState(false);
     const [scrolled, setScrolled] = useState(false);
-    const [menuOpen, setMenuOpen] = useState(false);
-
-    const NAV_ITEMS = [
-        { label: t.navAbout, href: '#about' },
-        { label: t.navProjects, href: '#projects' },
-        { label: t.navContact, href: '#contact' },
-    ];
 
     useEffect(() => {
-        const handleScroll = () => setScrolled(window.scrollY > 50);
-        window.addEventListener('scroll', handleScroll);
-        return () => window.removeEventListener('scroll', handleScroll);
+        const onScroll = () => setScrolled(window.scrollY > 8);
+        onScroll();
+        window.addEventListener('scroll', onScroll, { passive: true });
+        return () => window.removeEventListener('scroll', onScroll);
     }, []);
 
-    const handleClick = (e: React.MouseEvent<HTMLAnchorElement>, href: string) => {
-        e.preventDefault();
-        setMenuOpen(false);
-        const el = document.querySelector(href);
-        el?.scrollIntoView({ behavior: 'smooth' });
-    };
+    const items = [
+        { href: '#tools', label: t.navTools },
+        { href: '#work', label: t.navWork },
+        { href: '#about', label: t.navAbout },
+        { href: '#contact', label: t.navContact },
+    ];
 
     return (
-        <nav className={`navbar ${scrolled ? 'scrolled' : ''}`}>
-            <a href="#" className="nav-logo">
-                mert<span>.dev</span>
-            </a>
+        <header className={`nav${scrolled ? ' nav--scrolled' : ''}`}>
+            <div className="container nav__inner">
+                <a href="#top" className="nav__brand" onClick={() => setOpen(false)} aria-label="Yusuf Mert Türk">
+                    <span className="tok-p">~/</span>ymertturk<span className="nav__caret" aria-hidden="true" />
+                </a>
 
-            <div className="nav-right">
-                <ul className={`nav-links ${menuOpen ? 'open' : ''}`}>
-                    {NAV_ITEMS.map(item => (
-                        <li key={item.href}>
-                            <a href={item.href} onClick={e => handleClick(e, item.href)}>
-                                {item.label}
-                            </a>
-                        </li>
+                <nav className={`nav__links${open ? ' is-open' : ''}`} aria-label={t.menu}>
+                    {items.map((i, idx) => (
+                        <a key={i.href} href={i.href} onClick={() => setOpen(false)}>
+                            <span className="nav__idx">0{idx + 1}.</span>{i.label}
+                        </a>
                     ))}
-                </ul>
+                </nav>
 
-                <div className="lang-toggle">
-                    <button
-                        className={`lang-btn${lang === 'tr' ? ' lang-btn--active' : ''}`}
-                        onClick={() => setLang('tr')}
-                    >
-                        TR
-                    </button>
-                    <button
-                        className={`lang-btn${lang === 'en' ? ' lang-btn--active' : ''}`}
-                        onClick={() => setLang('en')}
-                    >
-                        EN
+                <div className="nav__end">
+                    <div className="lang" role="group" aria-label="Dil / Language">
+                        {(['tr', 'en'] as const).map(l => (
+                            <button key={l} type="button" className={lang === l ? 'is-active' : ''} aria-pressed={lang === l} onClick={() => setLang(l)}>
+                                {l.toUpperCase()}
+                            </button>
+                        ))}
+                    </div>
+                    <button type="button" className="nav__toggle" aria-expanded={open} aria-label={t.menu} onClick={() => setOpen(o => !o)}>
+                        <span /><span />
                     </button>
                 </div>
-
-                <button
-                    className="nav-toggle"
-                    onClick={() => setMenuOpen(!menuOpen)}
-                    aria-label="Toggle menu"
-                >
-                    <span />
-                    <span />
-                    <span />
-                </button>
             </div>
-        </nav>
+        </header>
     );
 }

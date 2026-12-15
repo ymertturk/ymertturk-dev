@@ -1,75 +1,29 @@
-import { useScrollReveal } from '../hooks/useScrollReveal';
 import { useI18n } from '../i18n';
-
-const SKILLS_BASE = [
-    { icon: '⚛️', name: 'React' },
-    { icon: '📘', name: 'TypeScript' },
-    { icon: '🟨', name: 'JavaScript' },
-    { icon: '🐍', name: 'Python' },
-    { icon: '🟢', name: 'Node.js' },
-    { icon: '🗄️', name: 'SQL' },
-    { icon: '🎨', name: 'CSS/SASS' },
-    { icon: '📱', name: 'React Native' },
-    { icon: '🤖', nameKey: 'automation' as const },
-    { icon: '🐙', name: 'Git' },
-    { icon: '🐳', name: 'Docker' },
-    { icon: '☁️', name: 'Cloud' },
-];
 
 export function About() {
     const { t } = useI18n();
-    const sectionRef = useScrollReveal();
-
-    const skills = SKILLS_BASE.map(s =>
-        'nameKey' in s && s.nameKey === 'automation'
-            ? { icon: s.icon, name: t.skillAutomation }
-            : { icon: s.icon, name: s.name! }
-    );
-
     return (
-        <section className="about section" id="about" ref={sectionRef}>
-            <div className="reveal">
-                <h2 className="section-title">
-                    {t.aboutTitle}<span className="gradient-text">.</span>
-                </h2>
-                <p className="section-subtitle">
-                    {t.aboutSubtitle}
-                </p>
-            </div>
-
-            <div className="about-grid">
-                <div className="about-info reveal reveal-delay-1">
-                    <h3>{t.aboutHeading}</h3>
-                    <p>{t.aboutP1}</p>
-                    <p>{t.aboutP2}</p>
-                    <p>{t.aboutP3}</p>
-                    <p>{t.aboutP4}</p>
-                    <p className="about-signature">{t.aboutSignature}</p>
-                    <p className="about-tagline"><em>{t.aboutTagline}</em></p>
-
-                    <div className="about-stats">
-                        <div className="stat-item">
-                            <div className="stat-number">5+</div>
-                            <div className="stat-label">{t.statProjects}</div>
-                        </div>
-                        <div className="stat-item">
-                            <div className="stat-number">10+</div>
-                            <div className="stat-label">{t.statTech}</div>
-                        </div>
-                        <div className="stat-item">
-                            <div className="stat-number">∞</div>
-                            <div className="stat-label">{t.statPassion}</div>
-                        </div>
-                    </div>
+        <section className="section" id="about">
+            <div className="container about">
+                <div data-reveal>
+                    <p className="label"><span className="label__hash">#</span>{t.aboutLabel}</p>
+                    <h2 className="section__title">{t.aboutTitle}</h2>
+                    <p className="about__text">{t.aboutP1}</p>
+                    <p className="about__text">{t.aboutP2}</p>
                 </div>
-
-                <div className="skills-grid reveal reveal-delay-2">
-                    {skills.map(skill => (
-                        <div key={skill.name} className="skill-card">
-                            <div className="skill-icon">{skill.icon}</div>
-                            <div className="skill-name">{skill.name}</div>
-                        </div>
-                    ))}
+                <div className="card stack-card" data-reveal>
+                    <p className="stack-card__head"><span className="tok-k">const</span> <span className="tok-v">stack</span> = {'{'}</p>
+                    <dl className="stack">
+                        {t.stack.map(s => (
+                            <div key={s.group}>
+                                <dt><span className="tok-p">{s.group}</span>:</dt>
+                                <dd>{s.items.split(', ').map((x, i, a) => (
+                                    <span key={x}><span className="tok-s">'{x}'</span>{i < a.length - 1 ? ', ' : ''}</span>
+                                ))}</dd>
+                            </div>
+                        ))}
+                    </dl>
+                    <p className="stack-card__head">{'}'}</p>
                 </div>
             </div>
         </section>

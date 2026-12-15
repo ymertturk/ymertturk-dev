@@ -1,64 +1,38 @@
-import { useScrollReveal } from '../hooks/useScrollReveal';
 import { useI18n } from '../i18n';
 
 export function Contact() {
     const { t } = useI18n();
-    const sectionRef = useScrollReveal();
-
-    const CONTACTS = [
-        {
-            icon: '📧',
-            label: 'Email',
-            value: 'operation@babilticaret.com',
-            href: 'mailto:operation@babilticaret.com',
-        },
-        {
-            icon: '📞',
-            label: t.contactPhone,
-            value: '+90 545 470 9233',
-            href: 'tel:+905454709233',
-        },
-        {
-            icon: '🌐',
-            label: 'Website',
-            value: 'babilticaret.com',
-            href: 'https://www.babilticaret.com',
-        },
-        {
-            icon: '💼',
-            label: t.contactCompany,
-            value: t.contactCompanyValue,
-            href: 'https://www.babilticaret.com',
-        },
+    const rows = [
+        { label: t.contactEmail, value: 'operation@babilticaret.com', href: 'mailto:operation@babilticaret.com' },
+        { label: t.contactPhone, value: '+90 545 470 92 33', href: 'tel:+905454709233' },
+        { label: t.contactWeb, value: 'babilticaret.com', href: 'https://www.babilticaret.com' },
+        { label: t.contactCompany, value: t.contactCompanyValue },
     ];
-
     return (
-        <section className="contact section" id="contact" ref={sectionRef}>
-            <div className="reveal">
-                <h2 className="section-title">
-                    {t.contactTitle}<span className="gradient-text">.</span>
-                </h2>
-                <p className="section-subtitle" style={{ margin: '0 auto var(--space-md)' }}>
-                    {t.contactSubtitle}
-                </p>
-            </div>
-
-            <div className="contact-links">
-                {CONTACTS.map((contact, i) => (
-                    <a
-                        key={contact.label}
-                        href={contact.href}
-                        target={contact.href.startsWith('http') ? '_blank' : undefined}
-                        rel={contact.href.startsWith('http') ? 'noopener noreferrer' : undefined}
-                        className={`contact-card reveal reveal-delay-${i + 1}`}
-                    >
-                        <div className="contact-card-icon">{contact.icon}</div>
-                        <div className="contact-card-info">
-                            <div className="contact-card-label">{contact.label}</div>
-                            <div className="contact-card-value">{contact.value}</div>
-                        </div>
+        <section className="section section--contact" id="contact">
+            <div className="container contact">
+                <div data-reveal>
+                    <p className="label"><span className="label__hash">#</span>{t.contactLabel}</p>
+                    <h2 className="section__title">{t.contactTitle}</h2>
+                    <p className="section__lead">{t.contactLead}</p>
+                    <a className="btn btn--primary btn--lg contact__mail" href="mailto:operation@babilticaret.com">
+                        <span className="tok-p">$</span> mail operation@babilticaret.com
                     </a>
-                ))}
+                </div>
+                <dl className="contact__list card" data-reveal>
+                    {rows.map(r => (
+                        <div key={r.label}>
+                            <dt>{r.label}</dt>
+                            <dd>
+                                {r.href ? (
+                                    <a href={r.href} {...(r.href.startsWith('http') ? { target: '_blank', rel: 'noopener noreferrer' } : {})}>
+                                        {r.value}
+                                    </a>
+                                ) : r.value}
+                            </dd>
+                        </div>
+                    ))}
+                </dl>
             </div>
         </section>
     );
