@@ -223,7 +223,7 @@ img { display: block; max-width: 100%; height: auto; }
 .tool__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; margin-top: 28px; }
 .tool__note { font: 500 12.5px/1 var(--mono); color: var(--ink-3); }
 .tool__same { margin-top: 18px; font-size: 14px; color: var(--ink-3); max-width: 56ch; }
-.shot { display: block; border-radius: 14px; overflow: hidden; border: 1px solid var(--line-2); background: #0d0d18; text-decoration: none; box-shadow: 0 30px 70px -30px rgba(129,140,248,.5); transform: perspective(1200px) rotateY(-6deg) rotateX(2deg); transition: transform .5s cubic-bezier(.2,.7,.2,1), box-shadow .5s; max-width: 400px; justify-self: center; width: 100%; }
+.shot { display: block; border-radius: 14px; overflow: hidden; border: 1px solid var(--line-2); background: #0d0d18; text-decoration: none; box-shadow: 0 30px 70px -30px rgba(129,140,248,.5); transform: perspective(1200px) rotateY(-5deg) rotateX(2deg); transition: transform .5s cubic-bezier(.2,.7,.2,1), box-shadow .5s; max-width: 520px; justify-self: center; width: 100%; }
 .shot:hover { transform: none; box-shadow: 0 30px 80px -24px rgba(167,139,250,.7); }
 .shot__bar { display: flex; align-items: center; gap: 6px; height: 34px; padding: 0 12px; border-bottom: 1px solid var(--line); background: rgba(255,255,255,0.03); }
 .shot__bar .term__dot { width: 9px; height: 9px; }

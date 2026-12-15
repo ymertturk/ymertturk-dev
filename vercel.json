@@ -39,7 +39,7 @@
   ],
   "headers": [
     {
-      "source": "/((?!assets/|wa-calculator/assets/).*)",
+      "source": "/((?!assets/|wa-data/).*)",
       "headers": [
         {
           "key": "Cache-Control",
@@ -57,11 +57,11 @@
       ]
     },
     {
-      "source": "/wa-calculator/assets/(.*)",
+      "source": "/wa-data/(.*)",
       "headers": [
         {
           "key": "Cache-Control",
-          "value": "public, max-age=31536000, immutable"
+          "value": "public, max-age=86400, stale-while-revalidate=604800"
         }
       ]
     }

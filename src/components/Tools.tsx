@@ -34,8 +34,8 @@ export function Tools() {
                         </div>
                         <img
                             src="/img/wa-calculator.jpg"
-                            width={400}
-                            height={506}
+                            width={800}
+                            height={520}
                             loading="lazy"
                             decoding="async"
                             alt={`${t.toolTitle}: 100 m, 10.27 → 1115`}
