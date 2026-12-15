@@ -31,10 +31,6 @@
     {
       "source": "/wa-calculator/:path*",
       "destination": "/wa-calculator/index.html"
-    },
-    {
-      "source": "/:path*",
-      "destination": "/index.html"
     }
   ],
   "headers": [

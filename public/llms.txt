@@ -1,0 +1,19 @@
+# Yusuf Mert Türk — ymertturk.dev
+
+> Yusuf Mert Türk’ün kişisel sitesi. Babil Ticaret’in pazaryeri, fiyat, stok ve sipariş altyapısını kuran ve işleten yazılımcı; atletizmde fotofiniş, sonuç ve puanlama araçları geliştirir; İstanbul 2027 Avrupa Oyunları atletizm organizasyonunda Türkiye Atletizm Federasyonu adına IT Manager.
+> Personal site of Yusuf Mert Türk: software for e-commerce operations (marketplace pricing, inventory, orders) and athletics technology (photo-finish, results, scoring).
+
+## Araçlar / Tools
+
+- [WA Puan Hesaplayıcı / WA Points Calculator](https://ymertturk.dev/wa-calculator): World Athletics Scoring Tables of Athletics 2025 Revised Edition tablolarından derece ⇄ puan hesabı. 162 branş: açık hava, salon (kısa pist), yol, yürüyüş, bayrak; dekatlon, heptatlon, pentatlon; puanın diğer branşlardaki karşılığı. Ücretsiz, kayıt gerekmez, Türkçe ve İngilizce. Exact performance ⇄ points lookup in the official 2025 tables. Shareable URLs: `?category=outdoor|indoor&gender=men|women&event=100m&mark=10.27` or `&points=1200`.
+
+## Çalışmalar / Work
+
+- [Ana sayfa / Home](https://ymertturk.dev/): projeler, kullanılan teknolojiler ve iletişim.
+- Babil Ticaret pazaryeri paneli: Amazon, Trendyol, Hepsiburada, n11, İdefix, Pazarama, PTTAvm ve Çiçeksepeti için dinamik fiyatlama, tek fiyat kapısı, otonom buybox bekçisi, canlı mutabakat, sürekli denetim.
+- Tedarikçi B2B sipariş botları, babilticaret.com, Kordoncum, Zeymer bayi portalı, FotoFiniş, atletizm performans paneli, Hakem Takip Sistemi.
+
+## İletişim / Contact
+
+- E-posta: operation@babilticaret.com
+- Şirket: BabilSoft, bir Babil Ticaret kuruluşu — https://www.babilticaret.com
