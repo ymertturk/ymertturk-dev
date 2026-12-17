@@ -40,7 +40,7 @@ export function Work() {
 
 function WorkCard({ w, n }: { w: WorkItem; n: number }) {
     const { t } = useI18n();
-    const wide = n === 1;
+    const wide = n === 1 || !!w.wide;
     const live = !!w.status && /canlı|live/i.test(w.status);
     return (
         <li className={`work card${wide ? ' work--wide' : ''}`} id={w.id} data-reveal>
@@ -63,7 +63,13 @@ function WorkCard({ w, n }: { w: WorkItem; n: number }) {
                         </ul>
                     )}
                 </div>
-                {wide && <Pipeline />}
+                {n === 1 && <Pipeline />}
+                {w.shots && (
+                    <a className="devices" href={w.url} target="_blank" rel="noopener noreferrer" aria-label={w.shots.alt}>
+                        <img className="devices__pc" src={w.shots.pc} width={1040} height={650} loading="lazy" decoding="async" alt={w.shots.alt} />
+                        <img className="devices__tel" src={w.shots.tel} width={360} height={780} loading="lazy" decoding="async" alt="" />
+                    </a>
+                )}
             </div>
             <div className="work__foot">
                 <ul className="tags">
@@ -78,6 +84,11 @@ function WorkCard({ w, n }: { w: WorkItem; n: number }) {
                     {w.url && (
                         <a className="link" href={w.url} target="_blank" rel="noopener noreferrer">
                             {w.urlLabel ?? t.visitLabel} <span aria-hidden="true">↗</span>
+                        </a>
+                    )}
+                    {w.extra && (
+                        <a className="link" href={w.extra.url} target="_blank" rel="noopener noreferrer">
+                            {w.extra.label} <span aria-hidden="true">↗</span>
                         </a>
                     )}
                 </div>

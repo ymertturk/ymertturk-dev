@@ -15,6 +15,11 @@ export interface Work {
     /** Dış bağlantı (site) */
     url?: string;
     urlLabel?: string;
+    /** İkinci bağlantı (ör. önce/sonra sunumu) */
+    extra?: { url: string; label: string };
+    /** Ekran görüntüleri: masaüstü + telefon */
+    shots?: { pc: string; tel: string; alt: string };
+    wide?: boolean;
     archived?: boolean;
 }
 
@@ -204,6 +209,26 @@ const tr: Locale = {
             status: 'Canlı',
             url: 'https://zeymer.com.tr',
             urlLabel: 'zeymer.com.tr',
+        },
+        {
+            id: 'istanbul-atletizm',
+            area: 'Atletizm · web sitesi',
+            title: 'İstanbul Atletizm İl Temsilciliği sitesi',
+            summary: 'İl temsilciliğinin sitesi Aralık 2026’da baştan yenilendi: eski tablo düzenli sayfaların yerine atletizm temalı, telefona tam uyumlu yeni tasarım.',
+            points: [
+                'Tartan pist, kulvarlar ve hareketli koşucularla atletizme özel tasarım.',
+                'Sonuç, statü ve programlarda arama ve yıla göre süzme.',
+                'Yarış kayıtları için tarihli kartlar.',
+                'Duyuru, belge ve kurul üyeleri için şifreli yönetim paneli.',
+                'Süresi dolmuş güvenlik sertifikası yenilendi; otomatik yenileme ve https yönlendirmesi.',
+            ],
+            tech: ['HTML/CSS/JS', 'Python', 'PHP', 'cPanel'],
+            status: 'Canlı',
+            url: 'https://www.istanbulatletizm.org',
+            urlLabel: 'istanbulatletizm.org',
+            extra: { url: 'https://www.istanbulatletizm.org/sunum/', label: 'Önce / sonra' },
+            shots: { pc: '/img/istanbul-atletizm-pc.jpg', tel: '/img/istanbul-atletizm-tel.jpg', alt: 'İstanbul Atletizm İl Temsilciliği yeni ana sayfa' },
+            wide: true,
         },
         {
             id: 'fotofinis',
@@ -513,6 +538,26 @@ const en: Locale = {
             status: 'Live',
             url: 'https://zeymer.com.tr',
             urlLabel: 'zeymer.com.tr',
+        },
+        {
+            id: 'istanbul-atletizm',
+            area: 'Athletics · website',
+            title: 'Istanbul Athletics Provincial Office website',
+            summary: 'The provincial office’s website was rebuilt from scratch in December 2026: an athletics-themed, fully mobile design replacing the old table-based pages.',
+            points: [
+                'Athletics-specific design with a tartan track, lanes and animated runners.',
+                'Search and filter by year across results, regulations and programmes.',
+                'Dated cards for race entries.',
+                'Password-protected admin panel for announcements, documents and committee members.',
+                'Expired security certificate renewed, with automatic renewal and https redirect.',
+            ],
+            tech: ['HTML/CSS/JS', 'Python', 'PHP', 'cPanel'],
+            status: 'Live',
+            url: 'https://www.istanbulatletizm.org',
+            urlLabel: 'istanbulatletizm.org',
+            extra: { url: 'https://www.istanbulatletizm.org/sunum/', label: 'Before / after' },
+            shots: { pc: '/img/istanbul-atletizm-pc.jpg', tel: '/img/istanbul-atletizm-tel.jpg', alt: 'Istanbul Athletics Provincial Office new home page' },
+            wide: true,
         },
         {
             id: 'fotofinis',

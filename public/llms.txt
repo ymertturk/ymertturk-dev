@@ -11,6 +11,7 @@
 
 - [Ana sayfa / Home](https://ymertturk.dev/): projeler, kullanılan teknolojiler ve iletişim.
 - Babil Ticaret pazaryeri paneli: Amazon, Trendyol, Hepsiburada, n11, İdefix, Pazarama, PTTAvm ve Çiçeksepeti için dinamik fiyatlama, tek fiyat kapısı, otonom buybox bekçisi, canlı mutabakat, sürekli denetim.
+- [İstanbul Atletizm İl Temsilciliği sitesi](https://www.istanbulatletizm.org): Aralık 2026’da baştan yenilendi; atletizm temalı, telefona uyumlu tasarım, sonuç/statü/programlarda arama, yarış kayıt kartları, yönetim paneli.
 - Tedarikçi B2B sipariş botları, babilticaret.com, Kordoncum, Zeymer bayi portalı, FotoFiniş, atletizm performans paneli, Hakem Takip Sistemi.
 
 ## İletişim / Contact
