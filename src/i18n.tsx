@@ -226,9 +226,6 @@ const tr: Locale = {
             status: 'Canlı',
             url: 'https://www.istanbulatletizm.org',
             urlLabel: 'istanbulatletizm.org',
-            extra: { url: 'https://www.istanbulatletizm.org/sunum/', label: 'Önce / sonra' },
-            shots: { pc: '/img/istanbul-atletizm-pc.jpg', tel: '/img/istanbul-atletizm-tel.jpg', alt: 'İstanbul Atletizm İl Temsilciliği yeni ana sayfa' },
-            wide: true,
         },
         {
             id: 'fotofinis',
@@ -555,9 +552,6 @@ const en: Locale = {
             status: 'Live',
             url: 'https://www.istanbulatletizm.org',
             urlLabel: 'istanbulatletizm.org',
-            extra: { url: 'https://www.istanbulatletizm.org/sunum/', label: 'Before / after' },
-            shots: { pc: '/img/istanbul-atletizm-pc.jpg', tel: '/img/istanbul-atletizm-tel.jpg', alt: 'Istanbul Athletics Provincial Office new home page' },
-            wide: true,
         },
         {
             id: 'fotofinis',
